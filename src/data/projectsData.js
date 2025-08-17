@@ -1,5 +1,5 @@
-import project1Img from '../assets/images/Car1.png';
-import project2Img from '../assets/images/Car3.png';
+import project1Img from '../assets/images/Car1.jpg';
+import project2Img from '../assets/images/Car3.jpg';
 
 const projectsData = [
   {

@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import ProjectCard from './ProjectCard';
-import projectsData from '../../data/projectsData';
+import projectsData from "../../data/projectsData.js";
 import './Projects.css';
 
 const Projects = () => {
@@ -24,11 +24,12 @@ const Projects = () => {
         {/* TODO: นักศึกษาเพิ่ม project list ที่นี่ */}
         <div className="projects-grid">
           <div className="project-placeholder">
+            
             <p>Add your projects here</p>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
