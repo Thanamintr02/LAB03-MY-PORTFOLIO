@@ -14,20 +14,19 @@ const Projects = () => {
       : projectsData.filter((project) => project.category === filter);
 
   return (
-    <div className="projects-section">
-      <h2>My Projects</h2>
-
-      {/* Optional: Filter */}
-      <div className="filter-buttons">
-        <button onClick={() => setFilter('All')}>All</button>
-        <button onClick={() => setFilter('Web')}>Web</button>
-        <button onClick={() => setFilter('App')}>App</button>
-      </div>
-
-      <div className="project-list">
-        {filteredProjects.map((project) => (
-          <ProjectCard key={project.id} {...project} />
-        ))}
+    <section id="projects" className="projects section">
+      <div className="container">
+        <h2 className="section-title">My Projects</h2>
+        <p className="section-subtitle">
+          Here are some of the projects I've worked on recently.
+        </p>
+        
+        {/* TODO: นักศึกษาเพิ่ม project list ที่นี่ */}
+        <div className="projects-grid">
+          <div className="project-placeholder">
+            <p>Add your projects here</p>
+          </div>
+        </div>
       </div>
     </div>
   );
