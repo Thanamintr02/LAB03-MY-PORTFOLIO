@@ -3,6 +3,7 @@ import './Projects.css';
 
 function Projects() {
   return (
+    
     <section id="projects" className="projects section">
       <div className="container">
         <h2 className="section-title">My Projects</h2>
@@ -11,6 +12,7 @@ function Projects() {
         </p>
         
         {/* TODO: นักศึกษาเพิ่ม project list ที่นี่ */}
+        
         <div className="projects-grid">
           <div className="project-placeholder">
             <p>Add your projects here</p>
